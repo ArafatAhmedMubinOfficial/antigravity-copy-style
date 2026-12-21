@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-copy-style",
+  "displayName": "Copy Video Style",
+  "version": "1.0.0",
+  "description": "Copies the editing style of one reference video into a one-page style card and a short original example video rendered with HyperFrames.",
+  "repository": "https://github.com/ArafatAhmedMubinOfficial/antigravity-copy-style",
+  "suggestedPrompts": [
+    "Copy the editing style of a YouTube, Instagram, or TikTok video link",
+    "Analyze a local video file's editing style and build a style card",
+    "Check if my computer is ready to copy video styles with HyperFrames"
+  ]
+}
